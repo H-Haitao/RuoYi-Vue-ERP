@@ -53,6 +53,12 @@
             <groupId>com.ruoyi</groupId>
             <artifactId>ruoyi-generator</artifactId>
         </dependency>
+        
+        <!-- ERP模块 -->
+        <dependency>
+            <groupId>com.ruoyi</groupId>
+            <artifactId>ruoyi-erp</artifactId>
+        </dependency>
 
     </dependencies>
 

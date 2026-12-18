@@ -76,6 +76,8 @@
 	<!-- Spring日志级别控制  -->
 	<logger name="org.springframework" level="warn" />
 
+    <logger name="com.ruoyi.erp" level="DEBUG" />
+
 	<root level="info">
 		<appender-ref ref="console" />
 	</root>
